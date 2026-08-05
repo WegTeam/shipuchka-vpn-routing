@@ -1,0 +1,11 @@
+{
+    "source":  "https://github.com/hydraponique/roscomvpn-routing",
+    "source_commit":  "77c1c5f3caa4d95399c8c99938123edc34e01b3f",
+    "generated_at_utc":  "2026-08-05T13:45:57.7938919Z",
+    "changed_only":  "Name field in JSON and decoded deeplink payload",
+    "names":  {
+                  "RoscomVPN":  "Shipuchka VPN",
+                  "RoscomVPN Whitelist":  "Shipuchka VPN Whitelist",
+                  "RoscomVPN JSON":  "Shipuchka VPN JSON"
+              }
+}
